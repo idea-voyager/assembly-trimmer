@@ -29,7 +29,7 @@ Useful in monorepo setups where multiple applications share common libraries, an
 ## Installation
 
 ```bash
-git clone https://github.com/yourname/AssemblyTrimmer
+git clone https://github.com/idea-voyager/AssemblyTrimmer
 cd AssemblyTrimmer
 dotnet build -c Release
 ```
