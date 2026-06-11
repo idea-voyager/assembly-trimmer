@@ -30,8 +30,8 @@ Useful in monorepo setups where multiple applications share common libraries, an
 ## Installation
 
 ```bash
-git clone https://github.com/idea-voyager/AssemblyTrimmer
-cd AssemblyTrimmer
+git clone https://github.com/idea-voyager/assembly-trimmer
+cd assembly-trimmer\src
 dotnet build -c Release
 ```
 
