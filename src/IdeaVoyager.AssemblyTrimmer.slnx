@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Info/">
+    <File Path="../LICENSE" />
+    <File Path="../README.md" />
+  </Folder>
+  <Project Path="IdeaVoyager.AssemblyTrimmer.csproj" />
+</Solution>
