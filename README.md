@@ -25,6 +25,7 @@ Useful in monorepo setups where multiple applications share common libraries, an
 
 - .NET Framework 4.8
 - [Mono.Cecil](https://github.com/jbevain/cecil) (referenced via NuGet)
+- [Costura.Fody](https://github.com/Fody/Costura) (referenced via NuGet)
 
 ## Installation
 
